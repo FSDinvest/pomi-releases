@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/FSDinvest/pomi-releases/releases/download/v1.0.0/POMi-v1.0.0.apk",
-  "changelog": "Comunicados da empresa, com mensagens de aniversário\nEscolha de empresa para quem trabalha em várias\nNovo ecrã de login, com leitura do código QR do servidor\nCâmara própria da app para fotos e documentos\nEcrãs adaptados a tablets\nFormatação de texto no chat: negrito, itálico, sublinhado e riscado\nPesquisa por palavras e sem acentos no chat, tarefas, suporte e despesas\nDespesas ligadas a tarefas\nGuardar colegas nos contactos do telemóvel, com escolha do SIM\nAnexos ao criar pedidos de suporte\nCalendário de ausências mais claro\nCompatível com Odoo 20\nMelhorias e correções",
+  "versionCode": 7,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/FSDinvest/pomi-releases/releases/download/v1.1.0/POMi-v1.1.0.apk",
+  "changelog": "Ver/Preencher folhas de trabalho de Turnos",
   "forceUpdate": false
 }
